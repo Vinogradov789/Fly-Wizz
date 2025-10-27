@@ -1,0 +1,6 @@
+export enum ETravelClass {
+  FIRST = "FIRST",
+  ECONOMY = "ECONOMY",
+  BUSINESS = "BUSINESS",
+  PREMIUM_ECONOMY = "PREMIUM_ECONOMY"
+}
